@@ -374,7 +374,7 @@ _Display icons / icon set / emojis_
 - [react-open-doodles](https://github.com/lunahq/react-open-doodles) - Awesome free illustrations as react components.
 - [react-icomoon](https://github.com/aykutkardas/react-icomoon) - With react-icomoon you can easily use the icons you have selected or created in icomoon.
 - [Lucide](https://github.com/lucide-icons/lucide) - Beautiful & consistent icon toolkit made by the community. Open-source project and a fork of Feather Icons.
-- [Keyline Icons](https://github.com/keyline-icons/keyline-icons) - [demo](https://keylineicons.com) - Free MIT icon set of 1,623 icons on a 24px grid, in stroke, two-tone, duotone and fill styles.
+- [Keyline Icons](https://github.com/keyline-icons/keyline-icons) - [demo](https://keylineicons.com) - Free MIT icon set of 2,380 icons on a 24px grid, in stroke, two-tone, duotone and fill styles.
 
 ### Paginator
 
