@@ -498,8 +498,8 @@ _Autosuggest / autocomplete / typeahead_
 #### Toggle
 
 - [@anatoliygatt/heart-switch](https://github.com/anatoliygatt/heart-switch) - [demo](https://codesandbox.io/s/demo-for-anatoliygatt-heart-switch-cds5p) - A fully themeable and accessible heart-shaped toggle switch component.
-- [react-ios-switch](https://github.com/clari/react-ios-switch) - React switch component.
 - [react-toggle](https://github.com/instructure-react/react-toggle) - An elegant, accessible toggle component for React. Also a glorified checkbox.
+- [react-toggle-component](https://github.com/gfazioli/react-toggle) - [demo](https://gfazioli.github.io/react-toggle/) - Accessible, themeable toggle switch styled through CSS variables, with zero runtime dependencies and TypeScript types.
 - [ui-switch](https://github.com/yairEO/ui-switch) - The most complete _Toggle_ component
 
 #### Slider
