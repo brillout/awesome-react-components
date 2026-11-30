@@ -919,7 +919,7 @@ _Scaffold / starter kit / Yeoman generator / stack ensemble / seed_
 - [phoenix](https://github.com/Sazito/phoenix) - A simple boilerplate that helps you make your react application with Server Side Rendering & Localization support.
 - [react-enterprise-starter-kit](https://github.com/anandgupta193/react-enterprise-starter-kit) - Highly Scalable and Performant Awesome React Starter Kit for an enterprise application with a very easy maintainable codebase.
 - [Tailwindadmin](https://tailwind-admin.com/) - Free Shadcn Dashboard Template Built On React and Tailwind CSS comes with Multiple-framework support
-- [Zelo](https://github.com/JinPen-G/Zelo) - [demo](https://jinpen-g.github.io/Zelo-website/harness/) - [docs](https://github.com/JinPen-G/Zelo#quick-start) - Multi-tenant SaaS foundation with a NestJS API, RBAC, subscriptions, and independently versioned business modules.
+- [Zelo](https://github.com/JinPen-G/Zelo) - [demo](https://jinpen-g.github.io/Zelo-website/harness/) - [docs](https://github.com/JinPen-G/Zelo#quick-start) - Multi-tenant Business OS foundation with a NestJS API, RBAC, subscriptions, and independently versioned business modules.
 
 ### Miscellaneous
 
