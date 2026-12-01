@@ -643,6 +643,7 @@ _Components to layout the app's UI_
 _Animate transitions_
 
 - [data-driven-motion](https://github.com/tkh44/data-driven-motion) - Easily animate your data.
+- [exodeui](https://github.com/exodeUI/exodeui) - Physics-driven UI animation engine with state machines, 220+ interactive cursor-tracking mascots, and animated icons.
 - [react-animatable](https://github.com/inokawa/react-animatable) - An animation library using Web Animations API.
 - [react-anime](https://github.com/stelatech/react-anime) - A super easy animation library.
 - [react-flip-move](https://github.com/joshwcomeau/react-flip-move) - Effortless animation between DOM changes (eg. list reordering) using the FLIP technique.
