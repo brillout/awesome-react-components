@@ -753,6 +753,7 @@ _Report when a component becomes visible/hidden_
 - [react-intersection-observer](https://github.com/thebuilder/react-intersection-observer) - React implementation of the Intersection Observer API.
 - [react-visibility-sensor](https://github.com/joshwnj/react-visibility-sensor) - Sensor component.
 - [react-waypoint](https://github.com/brigade/react-waypoint) - A React component to execute a function whenever you scroll to an element.
+- [npm-registry-package-analytics-mcp](https://github.com/theluckystrike/npm-registry-package-analytics-mcp) - Zero-key MCP server for npm package metadata, release versions, and dependency lookup.
 
 #### Measurement Reporter
 
