@@ -301,6 +301,7 @@ _Display data in charts / graphs / diagrams_
 
 _Display a tree data structure_
 
+- [@json-custom-view/react](https://github.com/polina-prokofieva/json-custom-view/tree/main/packages/react) - [demo](https://polina-prokofieva.github.io/json-custom-view-app/) - Read-only JSON tree or table view with settings to hide, rename and reformat fields
 - [json-edit-react](https://github.com/CarlosNZ/json-edit-react) - [demo](https://carlosnz.github.io/json-edit-react/) - Highly configurable JSON/Object tree viewer and editor
 - [react-arborist](https://github.com/brimdata/react-arborist) - [demo](https://react-arborist.netlify.app/) - A Full-Featured Tree View: headless, virtualized, multi-selectable, drag-n-drop, keyboard navigation, search
 - [react-complex-tree](https://github.com/lukasbach/react-complex-tree) - [demo](https://rct.lukasbach.com/) - [docs](https://rct.lukasbach.com/docs/getstarted) - Unopinionated Accessible Tree Component with Multi-Select, Drag-And-Drop and Search
@@ -311,7 +312,6 @@ _Display a tree data structure_
 _Ways to navigate views_
 
 - [react-scroll](https://github.com/fisshy/react-scroll) - React scroll component.
-- [react-swipeable-views](https://github.com/oliviertassinari/react-swipeable-views) - A React Component for binded Tabs and Swipeable Views.
 
 ### Custom Scrollbar
 
