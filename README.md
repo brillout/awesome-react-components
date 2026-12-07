@@ -147,6 +147,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 - [revo-grid](https://github.com/revolist/revogrid) - [demo/docs](https://revolist.github.io/revogrid/) - Powerfull Data Grid for React / AngularJS / Vue / Web Components with advanced customization.
 - [SheetXL](https://github.com/sheetxl/sheetxl) – A high-performance spreadsheet grid. TypeScript, ESM, Node/browser, Excel-compatible functions.
 - [SVAR React DataGrid](https://svar.dev/react/datagrid/) - [demo](https://docs.svar.dev/react/grid/samples/#/base/willow) - [docs](https://docs.svar.dev/react/grid/getting_started/) - React DataGrid with in-cell editing, tree data, context menu, virtual scrolling, etc.
+- [Syncfusion Spreadsheet](https://www.syncfusion.com/spreadsheet-editor-sdk/react-spreadsheet-editor) - [demo](https://document.syncfusion.com/demos/spreadsheet-editor/react/#/tailwind3/spreadsheet/default) - [docs](https://help.syncfusion.com/document-processing/excel/spreadsheet/react/getting-started) - Spreadsheet with formulas, formatting and XLSX import and export.
 
 ### Table
 
@@ -163,6 +164,7 @@ Please review our [contributing guidelines](https://github.com/brillout/awesome-
 - [simple-table](https://github.com/petera2c/simple-table) - [demo](https://www.simple-table.com/examples) - [docs](https://www.simple-table.com/docs) - Lightweight, fast and feature rich. Sorting/filtering, virtualization, tree data, nested headers, pinned columns, customized styling etc.
 
 - [KendoReact Grid](https://www.telerik.com/kendo-react-ui/components/grid/) - Powerful data grid component with 100+ ready-to-use features like paging, sorting, export to Excel, and more.
+- [Syncfusion Data Grid](https://www.syncfusion.com/react-components/react-data-grid) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/grid/overview) - [docs](https://help.syncfusion.com/grid-sdk/react/data-grid/getting-started) - Data Grid with row/column virtualization, Excel-like filtering, grouping, editing and Excel/PDF export.
 
 - [Material-React-Table](https://github.com/KevinVandy/material-react-table) - A fully featured Material UI V5 implementation of TanStack React Table V8, written from the ground up in TypeScript
 
@@ -268,7 +270,6 @@ _Loaders / spinners / progress bars — Let the user know that something is load
 
 _Display data in charts / graphs / diagrams_
 
-- [essential js 2 charts](https://github.com/syncfusion/ej2-react-ui-components/tree/master/components/charts) - Beautiful and interactive charts & graphs for react.
 - [EazyChart](https://github.com/Hexastack/eazychart) - [demo](https://docs.eazychart.com/#demos) - [docs](https://docs.eazychart.com) - Easily transform data into meaningful charts
 - [echarts for react](https://github.com/hustcc/echarts-for-react) - Wrapper around beautiful Apache Echarts
 - [jscharting-react](https://github.com/jscharting/jscharting-react) – React chart component offering a complete set of chart types and engaging data visualizations with [JSCharting](https://jscharting.com/).
@@ -283,6 +284,9 @@ _Display data in charts / graphs / diagrams_
 - [react-vis](https://github.com/uber/react-vis) - Data visualization library based on React and d3.
 - [recharts](https://github.com/recharts/recharts) - Redefined chart library built with React and D3.
 - [rumble-charts](https://github.com/rumble-charts/rumble-charts) - React components for building composable and flexible charts.
+- [Syncfusion Charts](https://www.syncfusion.com/react-components/react-charts) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/chart/overview) - [docs](https://help.syncfusion.com/chart-sdk/react/charts/getting-started) - Charts with zooming, tooltips and export.
+- [Syncfusion Diagram](https://www.syncfusion.com/diagram-sdk/react-diagram) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/diagram/default-functionality) - [docs](https://help.syncfusion.com/diagram-sdk/react/getting-started) - Diagram for flowcharts, org charts, mind maps and BPMN diagrams.
+- [Syncfusion Gantt Chart](https://www.syncfusion.com/gantt-sdk/react-gantt-chart) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/gantt/default) - [docs](https://help.syncfusion.com/gantt-sdk/react/gantt-chart/getting-started) - Gantt Chart with task dependencies, resource view, timeline zooming and drag-and-drop editing.
 - [victory](https://github.com/FormidableLabs/victory) - Data viz for React.
 - [semiotic](https://semiotic.nteract.io/) - Semiotic is a data visualization framework for React.
 - [SVAR React Gantt](https://svar.dev/react/gantt/) - [demo](https://docs.svar.dev/react/gantt/samples/#/base/willow) - [docs](https://docs.svar.dev/react/gantt/getting_started/) - Customizable, interactive Gantt chart component
@@ -339,6 +343,7 @@ _Ways to navigate views_
 - [react-leaflet](https://github.com/PaulLeCam/react-leaflet) - React components for Leaflet maps.
 - [react-map-gl](https://github.com/uber/react-map-gl) - A React wrapper for MapboxGL-js and overlay API.
 - [react-svg-map](https://github.com/VictorCazanave/react-svg-map) - [demo](https://victorcazanave.github.io/react-svg-map/) - A set of components to display an interactive SVG map.
+- [Syncfusion Maps](https://www.syncfusion.com/react-components/react-maps-library) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/maps/default) - [docs](https://help.syncfusion.com/chart-sdk/react/maps/getting-started) - Maps with markers, bubbles, legends and GeoJSON shapes.
 
 ### Time / Date / Age
 
@@ -426,6 +431,7 @@ _Sketch input using Canvas or SVG_
 - [react-split-pane](https://github.com/tomkp/react-split-pane) - React split-pane component.
 - [react-swipe-to-delete-ios](https://github.com/arnaudambro/react-swipe-to-delete-ios) - [demo](https://arnaudambro.github.io/react-swipe-to-delete-ios/) - To delete an item in a list the same way iOS does.
 - [react-swipeable-list](https://github.com/marekrozmus/react-swipeable-list) - [demo](https://marekrozmus.github.io/react-swipeable-list/) - Configurable component to render list with swipeable items.
+- [Syncfusion PDF Viewer](https://www.syncfusion.com/pdf-viewer-sdk/react-pdf-viewer) - [demo](https://document.syncfusion.com/demos/pdf-viewer/react/#/tailwind3/pdfviewer/default) - [docs](https://help.syncfusion.com/document-processing/pdf/pdf-viewer/react/getting-started) - PDF Viewer with annotation, form filling and signature support.
 - [typography](https://github.com/KyleAMathews/typography.js) - A powerful toolkit for building websites with beautiful typography.
 - [react-pulse-text](https://github.com/Kelsier90/React-Pulse-Text) - [demo/docs](https://kelsier90.github.io/React-Pulse-Text/) - Allows you to animate the text of any property of another component.
 - [captcha-image](https://github.com/tpkahlon/captcha-image) - Allows you to generate a random captcha image with options.
@@ -456,6 +462,7 @@ _Date picker / time picker / datetime picker / date range picker_
 - [react-calendar](https://github.com/wojtekmaj/react-calendar) - Ultimate calendar for your React app.
 - [react-date-picker](https://github.com/wojtekmaj/react-date-picker) - A date picker for your React app.
 - [schedule-x](https://github.com/schedule-x/schedule-x) - Material design event calendar and date picker components. Demo site: https://schedule-x.dev/
+- [Syncfusion Scheduler](https://www.syncfusion.com/scheduler-sdk/react-scheduler) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/schedule/overview) - [docs](https://help.syncfusion.com/scheduler-sdk/react/schedule/getting-started) - Scheduler with day, week, month, timeline and agenda views, resource grouping and drag-and-drop.
 
 #### Emoji picker
 
@@ -579,6 +586,7 @@ _Let the user define an order on a list_
 - [remirror](https://github.com/remirror/remirror) - [demo](https://remirror.io/playground) - [docs](https://remirror.io/docs) - ProseMirror toolkit for React.
 - [slate](https://github.com/ianstormtaylor/slate) - [demo](http://slatejs.org/) - [docs](https://docs.slatejs.org/) - A completely customizable framework for building rich text editors.
 - [smartblock](https://github.com/appleple/smartblock) - [demo](https://appleple.github.io/smartblock/) - [docs](https://appleple.github.io/smartblock/get-started) - Block based WYSIWYG editor based on ProseMirror.
+- [Syncfusion Rich Text Editor](https://www.syncfusion.com/rich-text-editor-sdk/react-rich-text-editor) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/rich-text-editor/tools) - [docs](https://help.syncfusion.com/rich-text-editor-sdk/react/rich-text-editor/getting-started) - Rich Text Editor with WYSIWYG and Markdown modes, tables, image upload, paste cleanup and a customizable toolbar.
 - [tiptap](https://github.com/ueberdosis/tiptap) - [demo](https://tiptap.dev/) - [docs](https://tiptap.dev/introduction) - The headless editor framework for web artisans.
 
 #### Markdown Editor
@@ -635,6 +643,7 @@ _Components to layout the app's UI_
 - [react-stonecutter](https://github.com/dantrain/react-stonecutter) - Animated grid layout component.
 - [react-colrow](https://github.com/phphe/react-colrow) - Responsive grid layout components. Based on css flexbox. Support fraction width, auto grow.
 - [react-schematic](https://github.com/umeshmk/react-schematic) - [demo](https://umeshmk.github.io/react-schematic) - Build responsive layouts using styled schematics without an overhead of any theme configuration
+- [Syncfusion Dashboard Layout](https://www.syncfusion.com/react-components/react-dashboard-layout) - [demo](https://ej2.syncfusion.com/react/demos/#/tailwind3/dashboard-layout/default) - [docs](https://help.syncfusion.com/chart-sdk/react/dashboard-layout/getting-started) - Dashboard Layout with draggable and resizable panels.
 
 ## UI Animation
 
