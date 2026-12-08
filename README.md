@@ -369,6 +369,7 @@ _Display images / photos_
 
 _Display icons / icon set / emojis_
 
+- [@boxicons/react](https://github.com/box-icons/boxicons-react) - [demo](https://boxicons.com) - 4,000+ free MIT icons in Basic, Filled and brand styles, as tree-shakeable components.
 - [iconify-react](https://github.com/iconify/iconify-react) - Over 40k icons from 50+ icon sets, including all popular icon and emoji sets.
 - [react-icons](https://github.com/gorangajic/react-icons) - Svg react icons of popular icon packs using ES6 imports.
 - [react-open-doodles](https://github.com/lunahq/react-open-doodles) - Awesome free illustrations as react components.
@@ -382,7 +383,6 @@ _Display a control element to paginate_
 
 - [react-paginate](https://github.com/AdeleD/react-paginate) - A ReactJS component that creates a pagination.
 - [react-laravel-paginex](https://github.com/lionix-team/react-laravel-paginex) - Laravel Pagination with ReactJS (customizable).
-- [paginated](https://github.com/makotot/paginated) - React render props & custom hook to build pagination.
 - [react-steps](https://github.com/tkwant/react-steps) - [Demo](https://stepper.tkwant.de/) - Responsive React Stepper.
 
 ### Markdown Viewer
