@@ -1075,6 +1075,7 @@ _Internationalization / L10n / localization / translation_
 ### Static Website Generator
 
 - [gatsby](https://github.com/gatsbyjs/gatsby) - Transform plain text into dynamic blogs and websites using React.js.
+- [pzza-docs](https://github.com/pzzaworks/pzza-docs) - [demo](https://docs.pzza.works/) - [docs](https://docs.pzza.works/) - MDX documentation framework for Next.js with search, Mermaid diagrams, KaTeX math and llms.txt output.
 
 ## Cloud Solutions
 
