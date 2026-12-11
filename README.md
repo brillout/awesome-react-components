@@ -992,10 +992,10 @@ _Internationalization / L10n / localization / translation_
 
 - [inferno](https://github.com/trueadm/inferno) - An extremely fast, React-like JavaScript library for building modern user interfaces.
 - [react-fastclick](https://github.com/JakeSidSmith/react-fastclick) - Fast Touch Events for React.
-- [react-static-container](https://github.com/reactjs/react-static-container) - Renders static content efficiently.
 
 #### Inspect
 
+- [react-memory-leak-detector](https://github.com/mvladm14/react-memory-leak-detector) - Detects memory leaks in components and hooks, in development and production, and emits leak events you can subscribe to.
 - [react-perf-tool](https://github.com/RamonGebben/react-perf-tool) - Debug performance of your React application.
 - [react-render-visualizer](https://github.com/redsunsoft/react-render-visualizer) - Render visualizer for ReactJS.
 
