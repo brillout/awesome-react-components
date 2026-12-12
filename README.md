@@ -240,6 +240,7 @@ _Loaders / spinners / progress bars — Let the user know that something is load
 
 - [react-simple-captcha](https://github.com/masroorejaz/react-simple-captcha) - [npm](https://www.npmjs.com/package/react-simple-captcha) - [demo](https://www.scriptse.com/blog/add-captcha-in-reactjs-application/react-simple-captcha-demo/) - React Simple Captcha is a very powerful, highly customizable and easy to use captcha for React JS.
 - [procaptcha](https://github.com/prosopo/captcha) - [demo](https://prosopo.io/) - [docs](https://docs.prosopo.io/) - Privacy focused free CAPTCHA
+- [TrustCaptcha](https://www.npmjs.com/package/@trustcomponent/trustcaptcha-react) - [docs](https://docs.trustcomponent.com/captcha/widget/react/) - Form CAPTCHA component with server-side token verification.
 
 ### Carousel
 
@@ -963,7 +964,6 @@ _Internationalization / L10n / localization / translation_
 - [react-backbone](https://github.com/jhudson8/react-backbone) - Backbone-aware mixins for react and a whole lot more.
 - [react-d3-library](https://github.com/react-d3-library/react-d3-library) - Open source library for using D3 in React.
 - [react-elm-components](https://github.com/evancz/react-elm-components) - Write React components in Elm.
-- [react-famous](https://github.com/pilwon/react-famous) - React bridge to Famo.us.
 - [react-localstorage](https://github.com/STRML/react-localstorage) - Simple componentized localstorage implementation for Facebook&#39;s React.
 - [react-lottie-player](https://github.com/mifi/react-lottie-player) - [demo](https://mifi.github.io/react-lottie-player/) - Declarative lottie animation player.
 - [react-on-rails](https://github.com/shakacode/react_on_rails) - Integration of React + Webpack + Rails to build Universal (Isomorphic) Apps.
