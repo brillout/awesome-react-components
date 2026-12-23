@@ -652,7 +652,7 @@ _Animate transitions_
 - [react-mt-svg-lines](https://github.com/moarwick/react-mt-svg-lines) - Wrapper to animate the line stroke in SVGs.
 - [react-router-transition](https://github.com/maisano/react-router-transition) - Transitions built for react-router, powered by react-motion.
 - [react-spring](https://github.com/react-spring/react-spring) - A spring physics based animation library.
-- [reacthive](https://github.com/reacthivedev/reacthive) - [demo](https://reacthive.dev/components) - [docs](https://reacthive.dev/docs) - Copy-in motion components: WebGL backgrounds, scroll scenes, draggable galleries, sliders, cursor and text effects.
+- [reacthive](https://github.com/reacthivedev/reacthive-ui) - [demo](https://reacthive.dev/components) - [docs](https://reacthive.dev/docs) - Copy-in motion components: WebGL backgrounds, scroll scenes, draggable galleries, sliders, cursor and text effects.
 - [react-ts-typewriter](https://github.com/gerardmarquinarubio/ReactTypewriter) - [demo](https://codesandbox.io/s/react-typewriter-example-mgyclf) - Easy to use and customizable typewriter effect for any text.
 - [framer-motion](https://github.com/framer/motion) - An animation and gesture library.
 - [react-track](https://github.com/gilbox/react-track) - Track the position of DOM elements. Create cool animations.
