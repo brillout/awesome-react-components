@@ -364,6 +364,7 @@ _Display images / photos_
 - [@frameright/react-image-display-control](https://github.com/Frameright/react-image-display-control) - Define zoom regions for smart responsive images.
 - [zoom-image](https://github.com/willnguyen1312/zoom-image) - [demo](https://willnguyen1312.github.io/zoom-image/examples/react.html) - [docs](https://willnguyen1312.github.io/zoom-image) - A little yet powerful framework agnostic library to zoom image on the web
 - [react-infinite-gallery](https://github.com/AlirezaAzizi145/react-infinite-gallery) – Infinite-scroll image gallery component for React apps.
+- [react-image-annotation-editor](https://github.com/founden-bot/react-image-annotation-editor) - [demo](https://snapapp.im/annotate/react) - [docs](https://snapapp.im/annotate/docs) - Zero-dependency (24 KB) image annotation, numbered steps, crop, and irreversible redaction editor for React 17-19 and Next.js.
 
 ### Icons
 
