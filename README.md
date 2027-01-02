@@ -16,6 +16,7 @@ Maintainers:
 
 - [@petebray](https://github.com/bluepeter), author of [Fluxguard](https://fluxguard.com) &mdash; monitor PROD website changes.
 - [@brillout](https://twitter.com/brillout), author of [Vike](https://vike.dev) &mdash; a fast Vite-based React framework that is flexible, lean, community-driven and dependable.
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension to inspect live web pages and extract Tailwind v4 tokens, DESIGN.md specs, typography, and color palettes.
 
 ### Contributing
 
